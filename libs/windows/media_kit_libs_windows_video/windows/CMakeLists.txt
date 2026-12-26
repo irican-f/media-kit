@@ -67,9 +67,9 @@ endfunction()
 # Detect architecture and set appropriate libmpv archive
 if(${FLUTTER_TARGET_PLATFORM} STREQUAL "windows-x64")
   set(LIBMPV_ARCH "x86_64")
-  set(LIBMPV "mpv-dev-x86_64-20260531-git-13a3e3a.7z")
-  set(LIBMPV_MD5 "69141eef346f9c82640274e6a0f36e7a")
-  set(LIBMPV_URL "https://github.com/DonutWare/mpv-winbuild-cmake/releases/download/20260531/${LIBMPV}")
+  set(LIBMPV "mpv-dev-x86_64-20261210-git-afd386480c.7z")
+  set(LIBMPV_MD5 "a96ac381de1fdf45b261c2f0f7b34426")
+  set(LIBMPV_URL "https://github.com/irican-f/media-kit/releases/download/libs-20261210/${LIBMPV}")
 else()
   set(LIBMPV_ARCH "aarch64")
   set(LIBMPV "mpv-dev-aarch64-20241021-git-0f78584.7z")
@@ -129,7 +129,7 @@ endif()
 set(ANGLE "ANGLE.7z")
 
 # Download URL & MD5 hash of the ANGLE archive.
-set(ANGLE_URL "https://github.com/alexmercerind/flutter-windows-ANGLE-OpenGL-ES/releases/download/v1.0.1/ANGLE.7z")
+set(ANGLE_URL "https://github.com/irican-f/media-kit/releases/download/libs-20261210/ANGLE.7z")
 set(ANGLE_MD5 "e866f13e8d552348058afaafe869b1ed")
 
 # Download location of the ANGLE archive.
